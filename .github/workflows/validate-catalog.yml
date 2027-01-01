@@ -1,0 +1,27 @@
+name: Validate Launcher Catalog
+
+on:
+  push:
+    paths:
+      - "launcher-catalog.json"
+  pull_request:
+    paths:
+      - "launcher-catalog.json"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON structure
+        run: |
+          python3 - <<'EOF'
+          import json
+          with open("launcher-catalog.json", "r", encoding="utf-8") as f:
+              data = json.load(f)
+          for key in ("featured", "mods", "socials"):
+              assert isinstance(data.get(key), list), f"{key} list olmalı"
+              for item in data[key]:
+                  assert item.get("name") and item.get("url") and item.get("image"), f"Eksik alan: {item}"
+          print("launcher-catalog.json geçerli.")
+          EOF
