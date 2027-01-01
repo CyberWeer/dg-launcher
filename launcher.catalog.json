@@ -11,13 +11,13 @@
       "name": "MX Bikes İndirme Linki",
       "sizeText": "İndirme Kartı",
       "url": "https://PAYLASIM_LINKI_MX_BIKES",
-      "image": "https://raw.githubusercontent.com/KULLANICI/REPO/main/assets/card-mxbikes.png"
+      "image": "https://raw.githubusercontent.com/CyberWeer/dg-launcher/main/assets/card-mxbikes.png"
     },
     {
       "name": "Open Tarmac Demo İndirme Linki",
       "sizeText": "Demo Kartı",
       "url": "https://PAYLASIM_LINKI_OPEN_TARMAC",
-      "image": "https://raw.githubusercontent.com/KULLANICI/REPO/main/assets/card-opentarmac.png"
+      "image": "https://raw.githubusercontent.com/CyberWeer/dg-launcher/main/assets/card-opentarmac.png"
     }
   ],
   "mods": [
@@ -25,7 +25,7 @@
       "name": "MX Bikes Güncel Mods Klasörü",
       "sizeText": "Mod Klasörü",
       "url": "https://PAYLASIM_LINKI_MODS_KLASORU",
-      "image": "https://raw.githubusercontent.com/KULLANICI/REPO/main/assets/mod-mxbikes-guncel.png"
+      "image": "https://raw.githubusercontent.com/CyberWeer/dg-launcher/main/assets/mod-mxbikes-guncel.png"
     }
   ],
   "socials": [
@@ -33,25 +33,25 @@
       "name": "TikTok",
       "handle": "@difg0d",
       "url": "https://www.tiktok.com/@difg0d",
-      "image": "https://raw.githubusercontent.com/KULLANICI/REPO/main/assets/card-tiktok.png"
+      "image": "https://raw.githubusercontent.com/CyberWeer/dg-launcher/main/assets/card-tiktok.png"
     },
     {
       "name": "Kick",
       "handle": "difgod",
       "url": "https://kick.com/difgod",
-      "image": "https://raw.githubusercontent.com/KULLANICI/REPO/main/assets/card-kick.png"
+      "image": "https://raw.githubusercontent.com/CyberWeer/dg-launcher/main/assets/card-kick.png"
     },
     {
       "name": "YouTube",
       "handle": "@difg0d",
       "url": "https://www.youtube.com/@difg0d",
-      "image": "https://raw.githubusercontent.com/KULLANICI/REPO/main/assets/card-youtube.png"
+      "image": "https://raw.githubusercontent.com/CyberWeer/dg-launcher/main/assets/card-youtube.png"
     },
     {
       "name": "Discord",
       "handle": "difgod",
       "url": "https://discord.gg/MJVYYrXw2c",
-      "image": "https://raw.githubusercontent.com/KULLANICI/REPO/main/assets/card-discord.png"
+      "image": "https://raw.githubusercontent.com/CyberWeer/dg-launcher/main/assets/card-discord.png"
     }
   ]
 }
