@@ -1,16 +1,13 @@
 {
   "hero": {
     "title": "DG Launcher Hazır",
-    "desc": "MX Bikes, Open Tarmac Demo, modlar ve yayınlar tek yerde.",
-    "meta": "v1.0.1",
-    "ctaTab": "files",
-    "ctaLabel": "Dosyalara Git"
+    "desc": "MX Bikes, Open Tarmac Demo, modlar ve yayınlar tek yerde."
   },
   "live": {
     "active": false,
-    "platform": "TikTok",
-    "title": "s",
-    "url": "s"
+    "platform": "Kick",
+    "title": "",
+    "url": "https://kick.com/difgod"
   },
   "featured": [
     {
@@ -33,9 +30,12 @@
       "id": "mxbikes-mods",
       "name": "MX Bikes Güncel Mods Klasörü",
       "tag": "mxbikes",
+      "version": "1.0.0",
+      "size": "120 MB",
       "url": "https://www.mx-bikes.com/",
       "image": "assets/mod-mxbikes-guncel.png",
-      "xp": 15
+      "xp": 15,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
     }
   ],
   "socials": [
